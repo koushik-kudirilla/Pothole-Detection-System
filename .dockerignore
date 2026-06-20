@@ -1,0 +1,41 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+ENV/
+env/
+.venv
+
+# IDEs
+.vscode
+.idea
+*.swp
+*.swo
+*.swn
+.DS_Store
+
+# Project specific
+uploads/
+.env
+*.log
+.pytest_cache/
+.coverage
+
+# Docker files (no need to copy into image)
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Documentation and notebooks
+*.ipynb
+Readme.md
+README.dataset.txt
+README.roboflow.txt
+New Text Document.txt

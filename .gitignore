@@ -1,0 +1,29 @@
+# Virtual Environment
+.venv/
+venv/
+
+Pothole-Detection--10/
+Pothole-detection-system-1/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+
+# Uploads
+uploads/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+
+
+# Logs
+*.log

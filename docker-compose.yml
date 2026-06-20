@@ -1,0 +1,42 @@
+version: '3.8'
+
+services:
+  pothole-detection:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pothole-detection-app
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./uploads:/app/uploads
+      - ./logs:/app/logs
+    environment:
+      - FLASK_ENV=production
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
+    # Uncomment below if using Ollama for AI agent analysis
+    # networks:
+    #   - detection-network
+    # depends_on:
+    #   - ollama
+
+  # Uncomment this service if you want to run Ollama in Docker
+  # ollama:
+  #   image: ollama/ollama:latest
+  #   container_name: ollama-service
+  #   ports:
+  #     - "11434:11434"
+  #   volumes:
+  #     - ollama-data:/root/.ollama
+  #   environment:
+  #     - OLLAMA_HOST=0.0.0.0:11434
+  #   networks:
+  #     - detection-network
+
+# volumes:
+#   ollama-data:
+
+# networks:
+#   detection-network:
+#     driver: bridge
